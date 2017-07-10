@@ -1,7 +1,7 @@
 welcome to TensorFlow Tutorials,
 
 
-a = tf.constant(5, name="input_a")
+`a = tf.constant(5, name="input_a")
 b = tf.constant(3, name="input_b")
 c = tf.multiply(a,b, name="mul_c")
 d = tf.add(a,b, name="add_d")
@@ -20,6 +20,8 @@ writer = tf.summary.FileWriter('./my_graph', sess.graph)
 print(sess.run(e))
 writer.close()
 sess.close()
+`
+
 
 
 
